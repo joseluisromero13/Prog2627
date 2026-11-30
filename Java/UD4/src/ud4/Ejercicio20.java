@@ -25,6 +25,8 @@ public class Ejercicio20 {
                 System.out.println(numeros[i][j] + " ");
             }
             System.out.println();
+            System.out.println("Filas:" + numeros);
+            
         }
         
         System.out.println("==============");
