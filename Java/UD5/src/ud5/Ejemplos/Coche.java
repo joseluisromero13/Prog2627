@@ -18,6 +18,6 @@ public class Coche{
     
     //Metodos
     void acelerar(){
-        velocidad = velocidad + 10;e:
+        velocidad = velocidad + 10;
     }
 }
