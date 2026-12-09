@@ -10,9 +10,10 @@ package Ejercicio25;
  */
 public class Persona {
     //Atributos
-    String nombre;
-    int edad;
+    private String nombre;
+    private int edad;
     
+    //Constructor  con dos atributis
     public Persona(String nombre, int edad){
         this.nombre = nombre;
         this.edad = edad;
@@ -37,6 +38,13 @@ public class Persona {
             System.out.println("Error eddad invalida");
         }
         
+        // this.edad = Math.abs(edad)
+        
+    public void mostrarInformacio() {
+        System.out.println("Nombre " + nombre);
+        System.out.println("Edad " + edad);
     }
+      
+    
     
 }

@@ -10,9 +10,9 @@ package Ejercicio26;
  */
 public class Producto {
     // Atributos
-    String nombre;
-    double precio;
-    int stock;
+    private String nombre;
+    private double precio;
+    private int stock;
 
     
     public Producto(String nombre, double precio, int stock) {

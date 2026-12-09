@@ -11,7 +11,7 @@ package Ejercicio25;
 public class Main {
     public static void main(String[] args) {
         Persona p1 = new Persona("Juanma", 23);
-        Persona p2 = new Persona("Pepa", 45);
+        Persona p2 = new Persona("Pepa", -45);
         
         p1.getNombre();
         p1.getEdad();   
