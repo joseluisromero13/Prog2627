@@ -19,7 +19,7 @@ public class Principal {
         System.out.println("Está Aprobado?:" + CalculadoraNotas.esAprobado(a2.getNota()));
         System.out.println("Está Aprobado?:" + CalculadoraNotas.esAprobado(a3.getNota()));
         
-        System.out.println("Media nota 1 nota 2" + CalculadoraNotas.calcularMedia(a1.getNota(), a2.getNota()));
+        System.out.println("Media nota 1 y nota 2: " + CalculadoraNotas.calcularMedia(a1.getNota(), a3.getNota()));
         
         
     }

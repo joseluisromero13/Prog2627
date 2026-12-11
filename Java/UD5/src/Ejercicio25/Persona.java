@@ -40,11 +40,11 @@ public class Persona {
         
         // this.edad = Math.abs(edad)
         
-    public void mostrarInformacio() {
-        System.out.println("Nombre " + nombre);
-        System.out.println("Edad " + edad);
-    }
+    //public void mostrarInformacio() {
+    //    System.out.println("Nombre " + nombre);
+    //    System.out.println("Edad " + edad);
+   
       
     
-    
+    }
 }

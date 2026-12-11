@@ -9,11 +9,12 @@ import modelo.Alumno;
  * @author 04_1DAW
  */
 public class CalculadoraNotas {
-    public static double esAprobado(double nota){
+    public static boolean esAprobado(double nota){
+        boolean aprobado;
         if (nota >= 5){
-            return nota;
+            return aprobado = true;
         } else 
-            return 0.0;
+            return aprobado = false;
     }
     
     public static double calcularMedia(double nota1, double nota2){
